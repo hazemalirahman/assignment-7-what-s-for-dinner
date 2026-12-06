@@ -1,0 +1,223 @@
+body{
+    background-color: #FFFAEC;
+}
+
+.icon-nav{
+    height: fit-content;
+}
+
+
+
+.first-span{
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    transform: translate(-50%, -50%);
+}
+
+
+:root {
+  --orange: #ff5a1f;
+  --orange-soft: #ffe9d9;
+  --cream-page: #fdf6e3;
+  --cream-panel: #fdf3e4;
+  --ink: #111827;
+  --muted: #4b5563;
+}
+
+body {
+  background: var(--cream-page);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.text-orange { color: var(--orange); }
+
+/* ---------- Card ---------- */
+.recipe-card {
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Image side ---------- */
+.recipe-image {
+  position: relative;
+  min-height: 460px;
+  /* Put your photo next to this file and name it pizza.jpg */
+  background:
+    url("pizza.jpg") center / cover no-repeat,
+    linear-gradient(135deg, #c8421f, #f2a65a);
+}
+
+.rating-badge {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #fff;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.rating-badge small { color: var(--muted); }
+
+.recipe-meta {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  justify-content: space-around;
+  padding: 18px 12px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.meta-item i { font-size: 1.5rem; }
+.meta-item strong { color: var(--ink); font-size: 0.95rem; }
+
+/* ---------- Content side ---------- */
+.recipe-body {
+  padding: 40px 48px;
+}
+
+.tag {
+  font-weight: 500;
+  font-size: 0.75rem;
+  padding: 6px 12px;
+}
+
+.tag-level   { background: #d1fae5; color: #047857; }
+.tag-cuisine { background: #dbeafe; color: #1d4ed8; }
+
+.recipe-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 8px 0 4px;
+}
+
+.recipe-subtitle {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
+
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--orange-soft);
+  color: var(--orange);
+  border: 0;
+  border-radius: 14px;
+}
+
+.icon-btn:hover {
+  background: #ffd9bf;
+  color: var(--orange);
+}
+
+/* ---------- Alert ---------- */
+.prep-alert {
+  background: #fdeeee;
+  color: #dc2626;
+  border-left: 4px solid #dc2626;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 32px;
+}
+
+.prep-alert small { font-size: 0.85rem; }
+
+/* ---------- Tabs ---------- */
+.recipe-tabs {
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+.recipe-tabs .nav-link {
+  color: var(--muted);
+  font-weight: 500;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 14px 16px;
+  white-space: nowrap;
+}
+
+.recipe-tabs .nav-link i { margin-right: 6px; }
+
+.recipe-tabs .nav-link:hover { color: var(--orange); }
+
+.recipe-tabs .nav-link.active {
+  color: var(--orange);
+  border-bottom-color: var(--orange);
+  background: none;
+}
+
+/* ---------- Ingredient list ---------- */
+.ingredient-list {
+  list-style: none;
+  counter-reset: item;
+  margin: 0;
+  padding: 24px;
+  background: var(--cream-panel);
+  border-radius: 20px;
+}
+
+.ingredient-list li {
+  counter-increment: item;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 7px 0;
+  color: #1f2937;
+}
+
+.ingredient-list li::before {
+  content: counter(item);
+  flex: 0 0 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f97316;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.ingredient-list.no-numbers li::before {
+  content: "";
+  flex-basis: 8px;
+  height: 8px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991.98px) {
+  .recipe-image { min-height: 420px; }
+  .recipe-body  { padding: 28px 24px; }
+  .recipe-title { font-size: 2rem; }
+}

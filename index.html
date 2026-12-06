@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="./css/all.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+
+<body>
+
+    
+
+     <nav id="navId" class="navbar navbar-expand-lg  fixed-top   px-4  bg-white  shadow-sm   ">
+
+        <div class=" w-100  d-flex justify-content-between">
+            
+            
+            <div class="navbar-brand  w-50  gap-2 d-flex">
+
+                <i class="fa-solid fa-utensils    icon-nav h text-white bg-warning p-3 fs- rounded-circle"></i>
+                <div> 
+                    <h3  class="  fw-bold fs-5 text-black  ">What's For Dinner</h3>
+                    <p class=" fs-6   text-secondary  ">Your daily meal inspiration</p>
+                </div>
+
+            </div>
+    
+        
+
+            <div class=" pt-4  ms-auto   " id="navbarSupportedContent">
+
+
+                <i class="fa-solid fa-bookmark fs-4  mx-2" style="color: rgb(87, 91, 98);"></i>
+
+                <i class="fa-solid fa-clock-rotate-left fs-4  mx-2" style="color: rgb(87, 91, 98);"></i>
+
+                <i class="fa-solid fa-gear fs-4  mx-2   " style="color: rgb(87, 91, 98);"></i>
+
+                <image src="./photos/avatar-2.jpg" class="rounded-circle   mx-2 border border-2 border-warning  " style="width: 40px; height: 40px;" alt="">
+
+            </div>
+        </div>
+
+    </nav>
+
+
+
+
+        <main class="container my-5 py-4 py-lg-5">
+            <article class="recipe-card row g-0 ">
+
+            
+            <div class="col-lg-5 recipe-image  position-relative rounded-top-4 overflow-hidden ">
+
+
+                <img  id="mealImg" src="./photos/photo-1574071318508-1cdbab80d002.jfif" class="img-fluid h-100 rounded-top-4 object-fit-cover" alt="">
+
+
+                <span class="rating-badge">
+                <i class="bi bi-star-fill text-warning"></i>
+                <strong  id="mealRating1">4.9</strong> <small id="mealRating2">(512 reviews)</small>
+                </span>
+
+                <div class="recipe-meta">
+                    <div class="meta-item">
+                        <i class="fa-solid fa-clock" style="color: rgb(233, 98, 16);"></i>
+                        <span>Prep Time</span>
+                        <strong id="mealPrep">90 min</strong>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fa-solid fa-fire-burner text-danger"></i>
+                        <span>Cook Time</span>
+                        <strong id="mealCook">12 min</strong>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fa-solid fa-people-group" style="color: rgb(20, 110, 190);"></i>
+                        <span>Servings</span>
+                        <strong id="mealServings">2 people</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: details -->
+            <div class="col-lg-7 recipe-body" id="recipeBody">
+
+                <div  id="mealTags" class="mb-2">
+                    <span class="badge rounded-pill tag tag-level">Intermediate</span>
+                    <span class="badge rounded-pill tag tag-cuisine">Italian</span>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-start gap-3">
+                    <div>
+                        <h1 class="recipe-title" id="mealName">Margherita Pizza</h1>
+                        <p class="recipe-subtitle" id="mealDescription">Classic Italian pizza with fresh mozzarella and basil</p>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn icon-btn" aria-label="Save recipe"><i class="fa-solid fa-bookmark" style="color: rgb(233, 98, 16);"></i></button>
+                        <button class="btn icon-btn" aria-label="Share recipe"><i class="fa-solid fa-share-nodes" style="color: rgb(233, 98, 16);"></i></button>
+                    </div>
+                </div>
+
+                
+
+                <!-- Tabs -->
+                <ul class="nav recipe-tabs"  role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-ingredients" type="button" role="tab">
+                        <i class="bi bi-list-check"></i> Ingredients
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-instructions" type="button" role="tab">
+                        <i class="bi bi-book-fill"></i> Instructions
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-nutrition" type="button" role="tab">
+                        <i class="bi bi-pie-chart-fill"></i> Nutrition
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-tips" type="button" role="tab">
+                        <i class="bi bi-lightbulb-fill"></i> Chef's Tips
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content">
+
+                <!-- Ingredients -->
+                    <div class="tab-pane fade show active" id="tab-ingredients" role="tabpanel">
+                        <ol class="ingredient-list">
+                        <li>300g pizza dough</li>
+                        <li>200g crushed tomatoes</li>
+                        <li>250g fresh mozzarella</li>
+                        <li>Fresh basil leaves</li>
+                        <li>2 tablespoons olive oil</li>
+                        <li>2 cloves garlic, minced</li>
+                        <li>Salt and pepper to taste</li>
+                        <li>Parmesan cheese for topping</li>
+                        </ol>
+                    </div>
+
+                    <!-- Instructions -->
+                    <div class="tab-pane fade" id="tab-instructions" role="tabpanel">
+                        <ol class="ingredient-list">
+                        <li>Preheat the oven to its highest setting with a baking stone inside.</li>
+                        <li>Stretch the dough into a thin round on a floured surface.</li>
+                        <li>Spread the tomatoes, then add garlic, mozzarella and olive oil.</li>
+                        <li>Bake for about 12 minutes until the crust is charred and the cheese bubbles.</li>
+                        <li>Top with fresh basil and parmesan, then serve.</li>
+                        </ol>
+                    </div>
+
+                    <!-- Nutrition -->
+                    <div class="tab-pane fade" id="tab-nutrition" role="tabpanel">
+                        <ol class="ingredient-list no-numbers">
+                        <li>Calories: 620 kcal</li>
+                        <li>Protein: 28 g</li>
+                        <li>Carbs: 74 g</li>
+                        <li>Fat: 22 g</li>
+                        </ol>
+                    </div>
+
+                    <!-- Tips -->
+                    <div class="tab-pane fade" id="tab-tips" role="tabpanel">
+                        <ol class="ingredient-list no-numbers">
+                        <li>Let the dough rest at room temperature before stretching.</li>
+                        <li>Pat the mozzarella dry so the pizza doesn't turn soggy.</li>
+                        <li>Add the basil after baking to keep it fresh.</li>
+                        </ol>
+                    </div>
+
+                </div>
+
+                
+                <button  onclick=" showRandomMeal()"  id="Try-Another-Recipe" class="icon-btn d-flex align-items-center gap-2 mt-3 w-50" aria-label="Try another recipe">
+                    <i class="fa-solid fa-rotate" style="color: hsl(19, 93%, 48%);"></i>
+                    <h6>Try Another Recipe</h6>
+                </button>
+                    
+                
+
+            </div>
+
+            </article>
+        </main>
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <script src="./main.js"></script>
+</body>
+</html>
